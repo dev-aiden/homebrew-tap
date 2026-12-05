@@ -1,9 +1,9 @@
 cask "kitroom" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.2"
-  sha256 arm:   "c234cafdd47b454944ffb422aa2449cf85fd7f4d4885c6ac76b5ea51697bd1cd",
-         intel: "040f13ee5d7672545d6a86c11f14c057540b2493af9410f064700dd1a6e7aa1d"
+  version "0.2.0"
+  sha256 arm:   "ae1d6154084965e98ba009666349a316ff7218f83bd5dd8b58a1b2fa58306b8f",
+         intel: "563ff4c4dbb3acd2547e2628b2187ba2dc6cf06a2945cd58e81647dcd0b8b542"
 
   url "https://github.com/dev-aiden/kitroom/releases/download/v#{version}/kitroom-#{version}-mac-#{arch}.dmg"
   name "Kitroom"
